@@ -19,6 +19,7 @@ Notes:
 
 1. The name of the revision is randomly generate.
 2. A route created in knative-serving-ingress gets flagged as out-of-sync. There needs to be a configuration in ArgoCD to disable this.
+3. Create `ProjectRequest` resource instead of a `namespace`
 
 ## Eventing
 
